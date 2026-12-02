@@ -110,7 +110,7 @@ services:
 
   qbittorrent:
     container_name: qbittorrent
-    image: ghcr.io/hotio/qbittorrent:release@sha256:77ee95229e046c9046af8745f3c4445c62c3863ff8813e19f286056fd0b32dd9
+    image: ghcr.io/hotio/qbittorrent:release@sha256:a5cbed8f12f8cabd4f934c8863c45b10f223a83584ba90fa855ed8ed690ce854
     restart: unless-stopped
     cap_add:
       - NET_ADMIN
